@@ -20,13 +20,23 @@ public class SceneController : MonoBehaviour
     public void NextLevel()
     {
         int currentIndex = SceneManager.GetActiveScene().buildIndex;
-        int nextIndex = currentIndex + 1;
+        int sceneCount = SceneManager.sceneCountInBuildSettings;
 
-        if (nextIndex >= SceneManager.sceneCountInBuildSettings)
+        if (sceneCount == 0)
         {
-            Debug.Log("No next level exists.");
+            Debug.LogError("No scenes have been added to the Build Settings.");
             return;
         }
+
+        int nextIndex = currentIndex + 1;
+
+        // If this is the final scene, return to the first scene.
+        if (nextIndex >= sceneCount)
+        {
+            nextIndex = 0;
+        }
+
+        Debug.Log("Loading scene with build index: " + nextIndex);
 
         SceneManager.LoadSceneAsync(nextIndex);
     }

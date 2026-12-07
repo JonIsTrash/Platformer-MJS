@@ -1,25 +1,25 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class Meny : MonoBehaviour
+public class Menu : MonoBehaviour
 {
-
-
-    //Main Menu
-    public void LoadLevel(int id)
+    public void PlayGame()
     {
-        SceneManager.LoadScene(id);
+        // Change 1 to the build index of your first gameplay scene.
+        SceneManager.LoadScene(1);
     }
 
-    //Quit game/exit play mode if in Editor
-    void Quit()
+    public void LoadLevel(int sceneIndex)
     {
-        Application.Quit(); //Quits the game (only works in build)
+        SceneManager.LoadScene(sceneIndex);
+    }
+
+    public void QuitGame()
+    {
+        Application.Quit();
+
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false; //Exits play mode (will only be executed in the editor)
+        UnityEditor.EditorApplication.isPlaying = false;
 #endif
-
     }
-
-    //Ændre på det senere Maria. Skulle bare rykke dit kode til en anden script.
 }
