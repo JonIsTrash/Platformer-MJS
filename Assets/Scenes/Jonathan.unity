@@ -1396,7 +1396,8 @@ PrefabInstance:
       value: HealthSystem
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 522315385379051206, guid: d4513e2219a358346ad21aac93bffac8, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d4513e2219a358346ad21aac93bffac8, type: 3}
@@ -1528,19 +1529,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5203134671382874553, guid: e8cea5b7c3faf124b8010099d341c928, type: 3}
       propertyPath: m_Size.x
-      value: 4.208129
+      value: 4.2753773
       objectReference: {fileID: 0}
     - target: {fileID: 5203134671382874553, guid: e8cea5b7c3faf124b8010099d341c928, type: 3}
       propertyPath: m_Size.y
-      value: 5.393195
+      value: 5.1110325
       objectReference: {fileID: 0}
     - target: {fileID: 5203134671382874553, guid: e8cea5b7c3faf124b8010099d341c928, type: 3}
       propertyPath: m_Offset.x
-      value: 0.033625603
+      value: 0.0000014305115
       objectReference: {fileID: 0}
     - target: {fileID: 5203134671382874553, guid: e8cea5b7c3faf124b8010099d341c928, type: 3}
       propertyPath: m_Offset.y
-      value: 0.10340202
+      value: 0.24448359
       objectReference: {fileID: 0}
     - target: {fileID: 5776635746013825691, guid: e8cea5b7c3faf124b8010099d341c928, type: 3}
       propertyPath: m_LocalPosition.x
