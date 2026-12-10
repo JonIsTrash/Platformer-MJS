@@ -1,7 +1,7 @@
-using Microsoft.Unity.VisualStudio.Editor;
+
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.UIElements;
+
 using Image = UnityEngine.UI.Image;
 
 public class NewMonoBehaviourScript : MonoBehaviour
